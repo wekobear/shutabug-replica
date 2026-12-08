@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.local-checks/
+.DS_Store

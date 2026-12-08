@@ -1,0 +1,57 @@
+@font-face {
+  font-family: Kalice;
+  src: url('/assets/fonts/kalice-regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: Kalice;
+  src: url('/assets/fonts/kalice-italic.woff2') format('woff2');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Kon Tiki Aloha JF';
+  src: url('/assets/fonts/kon-tiki-aloha-jf.woff2') format('woff2');
+  font-weight: 400;
+  font-display: swap;
+}
+:root {
+  --paper: #f5f3ee;
+  --wall: #f8f7f4;
+  --ink: #141414;
+  --muted: #6b6862;
+  --line: rgba(20, 20, 20, 0.12);
+  --panel: #f2f2f0;
+  --glass: rgba(242, 242, 240, 0.84);
+  --wash: rgba(20, 20, 20, 0.045);
+  --serif: Kalice, Georgia, serif;
+  --display: 'Kon Tiki Aloha JF', Impact, sans-serif;
+  --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  --bar: 67px;
+  --gutter: clamp(16px, 1.8vw, 30px);
+  --hair: 1px solid var(--line);
+  --radius: 4px;
+  --ceiling: #f0efeb;
+  --floor: #d3d1ca;
+  --near: #f5f4ef;
+  --gallery-hud: #141414;
+  color-scheme: light;
+}
+:root[data-theme='dark'] {
+  --paper: #0c0c0d;
+  --wall: #111113;
+  --ink: #f3f1ec;
+  --muted: #b0ada6;
+  --line: rgba(243, 241, 236, 0.17);
+  --panel: #181819;
+  --glass: rgba(20, 20, 22, 0.72);
+  --wash: rgba(255, 255, 255, 0.065);
+  --ceiling: #151922;
+  --floor: #2b2c31;
+  --near: #d1cfc9;
+  --gallery-hud: #f3f1ec;
+  color-scheme: dark;
+}

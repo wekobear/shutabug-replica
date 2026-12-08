@@ -1,0 +1,55 @@
+{
+  "base": "USD",
+  "errors": {},
+  "fetchedAt": "2026-12-08T03:12:32.780Z",
+  "rates": {
+    "USD": 1,
+    "GBP": 0.7777440755345045,
+    "NGN": 1510.5968368102237,
+    "EUR": 0.9301114273489964,
+    "ZAR": 17.55981751837635,
+    "KES": 131.62380337509757,
+    "SAR": 3.796305435550123,
+    "CAD": 1.4373619234202315
+  },
+  "rules": {
+    "CAD": {
+      "roundingIncrement": 1,
+      "roundingMode": "nearest"
+    },
+    "SAR": {
+      "roundingIncrement": 1,
+      "roundingMode": "nearest"
+    },
+    "KES": {
+      "roundingIncrement": 100,
+      "roundingMode": "nearest"
+    },
+    "ZAR": {
+      "roundingIncrement": 1,
+      "roundingMode": "nearest"
+    },
+    "EUR": {
+      "roundingIncrement": 1,
+      "roundingMode": "nearest"
+    },
+    "NGN": {
+      "roundingIncrement": 100,
+      "roundingMode": "nearest"
+    },
+    "GBP": {
+      "roundingIncrement": 1,
+      "roundingMode": "nearest"
+    }
+  },
+  "source": "stripe_fx",
+  "symbols": [
+    "GBP",
+    "NGN",
+    "EUR",
+    "ZAR",
+    "KES",
+    "SAR",
+    "CAD"
+  ]
+}

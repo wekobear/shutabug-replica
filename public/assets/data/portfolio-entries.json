@@ -1,0 +1,76 @@
+{
+  "title": "Portfolio",
+  "hint": "Drag along the shelf",
+  "entries": [
+    {
+      "countLabel": "4 covers",
+      "href": "/portfolio/book-covers",
+      "piece": {
+        "face": {
+          "kind": "image",
+          "src": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_J7mh2ErZAvB7EG/original/africana-cover-594x720.webp",
+          "localPath": "research/assets/projects/africana-an-encyclopedia-of-an-amazing-continent-face.webp"
+        },
+        "h": 30.8,
+        "kind": "book",
+        "spine": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ebkMs9bSBIczdr/original/africana-spine-40x720.webp",
+        "spineWide": 1.3,
+        "w": 25
+      },
+      "scene": "books",
+      "slug": "book-covers",
+      "title": "Book Covers"
+    },
+    {
+      "countLabel": "8 walls",
+      "href": "/portfolio/murals",
+      "piece": {
+        "face": {
+          "kind": "image",
+          "src": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_8fMYSvXdlTJWv4/original/stem-lab-main-wall-8601a3-720x405.webp",
+          "localPath": "research/assets/projects/portfolio-murals.webp"
+        },
+        "h": 1080,
+        "kind": "mural",
+        "w": 1920
+      },
+      "scene": "mural",
+      "slug": "murals",
+      "title": "Murals"
+    },
+    {
+      "countLabel": "13 pieces",
+      "href": "/portfolio/paintings",
+      "piece": {
+        "face": {
+          "kind": "image",
+          "src": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_lQmUlLQDbIN6zc/original/20211007-221247-d08fea-720x720.webp",
+          "localPath": "research/assets/projects/portfolio-paintings.webp"
+        },
+        "h": 1920,
+        "kind": "sheet",
+        "w": 1920
+      },
+      "scene": "wall",
+      "slug": "paintings",
+      "title": "Paintings"
+    },
+    {
+      "countLabel": "5 films",
+      "href": "/portfolio/animations",
+      "piece": {
+        "face": {
+          "kind": "video",
+          "src": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_0adffcb639124321959f887519c2a62a/video/preview/preview.mp4",
+          "localPath": "research/assets/videos/brooklyn-tea-preview.mp4"
+        },
+        "h": 1,
+        "kind": "screen",
+        "w": 1.7777777777777777
+      },
+      "scene": "screen",
+      "slug": "animations",
+      "title": "Animations"
+    }
+  ]
+}

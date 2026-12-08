@@ -1,0 +1,1609 @@
+[
+  {
+    "url": "inline-svg (extracted from CSS/DOM)",
+    "rel_path": "brand/grain-noise.svg",
+    "category": "brand-inline-svg",
+    "role": "Extracted inline SVG (grain-noise.svg)",
+    "bytes": 217,
+    "valid": true
+  },
+  {
+    "url": "inline-svg (extracted from CSS/DOM)",
+    "rel_path": "brand/icon-social-x.svg",
+    "category": "brand-inline-svg",
+    "role": "Extracted inline SVG (icon-social-x.svg)",
+    "bytes": 471,
+    "valid": true
+  },
+  {
+    "url": "inline-svg (extracted from CSS/DOM)",
+    "rel_path": "brand/icon-social-instagram.svg",
+    "category": "brand-inline-svg",
+    "role": "Extracted inline SVG (icon-social-instagram.svg)",
+    "bytes": 1089,
+    "valid": true
+  },
+  {
+    "url": "inline-svg (extracted from CSS/DOM)",
+    "rel_path": "brand/icon-social-tiktok.svg",
+    "category": "brand-inline-svg",
+    "role": "Extracted inline SVG (icon-social-tiktok.svg)",
+    "bytes": 666,
+    "valid": true
+  },
+  {
+    "url": "https://shutabug.com/_next/static/immutable/media/Kalice_Regular-s.p.1d6zmw-ktml6s.woff2",
+    "rel_path": "fonts/kalice-regular.woff2",
+    "category": "font",
+    "role": "Primary body & UI serif font (Kalice Regular 400)",
+    "bytes": 55412,
+    "contentType": "font/woff2",
+    "valid": true
+  },
+  {
+    "url": "https://shutabug.com/_next/static/immutable/media/Kalice_Italic-s.p.1k-yabzk22137.woff2",
+    "rel_path": "fonts/kalice-italic.woff2",
+    "category": "font",
+    "role": "Italic body & wall-label serif font (Kalice Italic 400)",
+    "bytes": 61044,
+    "contentType": "font/woff2",
+    "valid": true
+  },
+  {
+    "url": "https://use.typekit.net/af/fa83a3/00000000000000007735b3df/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3",
+    "rel_path": "fonts/kon-tiki-aloha-jf.woff2",
+    "category": "font",
+    "role": "Display & headline typeface from Typekit (Kon-Tiki Aloha JF 400)",
+    "bytes": 27280,
+    "contentType": "application/font-woff2",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_qilzieMbqdOcGu/original/shutabug-logo-1.svg",
+    "rel_path": "brand/shutabug-logo.svg",
+    "category": "brand",
+    "role": "Header spiky-haired head logo (41x34)",
+    "bytes": 12308,
+    "contentType": "image/svg+xml",
+    "valid": true
+  },
+  {
+    "url": "https://shutabug.com/safari-pinned-tab.svg",
+    "rel_path": "brand/safari-pinned-tab.svg",
+    "category": "brand",
+    "role": "Monochrome vector mask icon",
+    "bytes": 12271,
+    "contentType": "image/svg+xml",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_YXZ2RZIBxPN0W9/original/bracket-1.svg",
+    "rel_path": "brand/commissioned-bracket.svg",
+    "category": "brand",
+    "role": "Decorative left/right bracket framing 'Commissioned By' marquee on /info",
+    "bytes": 547,
+    "contentType": "image/svg+xml",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_2Hq5s8T2Xzc9U3/original/favicon.e1613e7d.png",
+    "rel_path": "brand/favicon.png",
+    "category": "brand",
+    "role": "Site favicon PNG",
+    "bytes": 62910,
+    "contentType": "image/png",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_vq5Kcq06kpu3YP/original/apple-touch-icon-180x180.37dc8469.png",
+    "rel_path": "brand/apple-touch-icon-180x180.png",
+    "category": "brand",
+    "role": "Apple touch icon 180x180",
+    "bytes": 9456,
+    "contentType": "image/png",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_BNn2syFi59UPn8/original/og-default.442e4dab-1200x630.webp",
+    "rel_path": "brand/og-default-1200x630.webp",
+    "category": "brand",
+    "role": "OpenGraph social sharing card (1200x630)",
+    "bytes": 7566,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://shutabug.com/site.webmanifest",
+    "rel_path": "brand/site.webmanifest",
+    "category": "brand",
+    "role": "Web App Manifest",
+    "bytes": 396,
+    "contentType": "application/manifest+json; charset=utf-8",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_twNDLpnMLGjHZW/original/about-head.glb",
+    "rel_path": "models/about-head.glb",
+    "category": "model-3d",
+    "role": "3D GLB spiky-haired Shutabug head sculpture on /info hero",
+    "bytes": 1118692,
+    "contentType": "model/gltf-binary",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ZM2lCtaefWPalj/original/tee-1.glb",
+    "rel_path": "models/tee-1.glb",
+    "category": "model-3d",
+    "role": "3D GLB Bella+Canvas 3001 T-shirt mesh on /shop/all & /shop/shirts",
+    "bytes": 430440,
+    "contentType": "model/gltf-binary",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_3dc7068286ad4e539c619ca29fe4a405/video/preview/preview.mp4",
+    "rel_path": "videos/showreel-many-doings-preview.mp4",
+    "category": "video",
+    "role": "/info full-bleed feature showreel 'The many doings of Shutabug' MP4",
+    "bytes": 2443158,
+    "contentType": "video/mp4",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_3dc7068286ad4e539c619ca29fe4a405/video/thumbnail/browser.jpg",
+    "rel_path": "videos/showreel-many-doings-poster.jpg",
+    "category": "video-poster",
+    "role": "/info showreel poster thumbnail JPG",
+    "bytes": 198962,
+    "contentType": "image/jpeg",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_0adffcb639124321959f887519c2a62a/video/preview/preview.mp4",
+    "rel_path": "videos/brooklyn-tea-preview.mp4",
+    "category": "video",
+    "role": "Selected Projects & Portfolio 'Brooklyn Tea' animation loop MP4",
+    "bytes": 2265168,
+    "contentType": "video/mp4",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_zadjEaX83EWNRx/original/bbc-1-97x29.webp",
+    "rel_path": "clients/01-bbc.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: BBC (97x29)",
+    "bytes": 756,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_NTmWBOAgFw9Iiw/original/disney-1-140x59.webp",
+    "rel_path": "clients/02-disney.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Disney (140x59)",
+    "bytes": 2052,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_x8E2QOjRFU7mpw/original/meta-1-165x33.webp",
+    "rel_path": "clients/03-meta.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Meta (165x33)",
+    "bytes": 1752,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_suYOFmZzKinWOZ/original/flutterwave-1-227x37.webp",
+    "rel_path": "clients/04-flutterwave.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Flutterwave (227x37)",
+    "bytes": 3160,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_wIfN3YfLeNTjGR/original/desperados-1-116x72.webp",
+    "rel_path": "clients/05-desperados.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Desperados (116x72)",
+    "bytes": 5036,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_VZpHDz6ZWKyypy/original/hype-1-134x56.webp",
+    "rel_path": "clients/06-hype.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Hype (134x56)",
+    "bytes": 2304,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_3fitUapMyLWjga/original/balmain-1-160x47.webp",
+    "rel_path": "clients/07-balmain-paris.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Balmain Paris (160x47)",
+    "bytes": 2606,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_cnQUwbbejQkSqB/original/absolut-1-165x35.webp",
+    "rel_path": "clients/08-absolut.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Absolut (165x35)",
+    "bytes": 1746,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_gSByKDBMniV8Zc/original/piggyvest-1-209x40.webp",
+    "rel_path": "clients/09-piggyvest.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: PiggyVest (209x40)",
+    "bytes": 2128,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_tPavqt43oDWuq6/original/brooklyn-tea-1-187x79.webp",
+    "rel_path": "clients/10-brooklyn-tea.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Brooklyn Tea (187x79)",
+    "bytes": 4476,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_1JACh3S1MnNnOo/original/sterling-1-184x58.webp",
+    "rel_path": "clients/11-sterling.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Sterling (184x58)",
+    "bytes": 1936,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_EcL83yfPND7Run/original/quarto-1-164x45.webp",
+    "rel_path": "clients/12-quarto.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Quarto (164x45)",
+    "bytes": 1864,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_CupZViPQrlOC5n/original/the-republic-1-243x69.webp",
+    "rel_path": "clients/13-the-republic.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: The Republic (243x69)",
+    "bytes": 3152,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_hsWdfEKv9MzZWx/original/imisi3d-1-99x89.webp",
+    "rel_path": "clients/14-imisi3d.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: imisi3D (99x89)",
+    "bytes": 1804,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_HygmxLrXrdJSbb/original/shuttlers-1-234x45.webp",
+    "rel_path": "clients/15-shuttlers.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Shuttlers (234x45)",
+    "bytes": 2416,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_sdO7KHsKWB2CkB/original/mtv-base-1-66x65.webp",
+    "rel_path": "clients/16-mtv-base.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: MTV Base (66x65)",
+    "bytes": 2452,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ahMArvsk3Gvm14/original/cchub-1-269x61.webp",
+    "rel_path": "clients/17-co-creation-hub.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Co-Creation Hub (269x61)",
+    "bytes": 3100,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_a8276a86971b4886b39aa1ec9baf07d7/original/dhf-1-362x71.webp",
+    "rel_path": "clients/18-djimon-hounsou-foundation.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Djimon Hounsou Foundation (362x71)",
+    "bytes": 2442,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_7aa5090f3791452f9ff856a96d3ddf2b/original/adi-1-102x69.webp",
+    "rel_path": "clients/19-adidas.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Adidas (102x69)",
+    "bytes": 942,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_988e784733414dc6a58cd178a12b7031/original/gollancz-logo-1-225x59.webp",
+    "rel_path": "clients/20-gollancz.webp",
+    "category": "client-logo",
+    "role": "'Commissioned By' marquee mask logo: Gollancz (225x59)",
+    "bytes": 1712,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_J7mh2ErZAvB7EG/original/africana-cover-594x720.webp",
+    "rel_path": "projects/africana-an-encyclopedia-of-an-amazing-continent-face.webp",
+    "category": "project",
+    "role": "Selected Project 3D cover texture: Africana — An encyclopedia of an amazing continent",
+    "bytes": 107962,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ebkMs9bSBIczdr/original/africana-spine-40x720.webp",
+    "rel_path": "projects/africana-an-encyclopedia-of-an-amazing-continent-spine.webp",
+    "category": "project",
+    "role": "Selected Project 3D book spine texture: Africana — An encyclopedia of an amazing continent",
+    "bytes": 7076,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_RcuVOS2A5Wr0JK/original/the-dance-of-shadows-cover-480x720.webp",
+    "rel_path": "projects/the-song-of-godhunters-trilogy-face.webp",
+    "category": "project",
+    "role": "Selected Project 3D cover texture: The song of Godhunters - Trilogy",
+    "bytes": 55712,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Pxf3H6sW4GnaD7/original/the-dance-of-shadows-spine-137x720.webp",
+    "rel_path": "projects/the-song-of-godhunters-trilogy-spine.webp",
+    "category": "project",
+    "role": "Selected Project 3D book spine texture: The song of Godhunters - Trilogy",
+    "bytes": 9532,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_9xy7PzF7CVcT5t/original/qnncqhhy9m2eeujj-519x720.webp",
+    "rel_path": "projects/the-beautiful-game-face.webp",
+    "category": "project",
+    "role": "Selected Project 3D cover texture: The Beautiful Game",
+    "bytes": 72562,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_8fMYSvXdlTJWv4/original/stem-lab-main-wall-8601a3-720x405.webp",
+    "rel_path": "projects/portfolio-murals.webp",
+    "category": "portfolio",
+    "role": "Portfolio category shelf lead asset: Murals (8 walls)",
+    "bytes": 31740,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_lQmUlLQDbIN6zc/original/20211007-221247-d08fea-720x720.webp",
+    "rel_path": "projects/portfolio-paintings.webp",
+    "category": "portfolio",
+    "role": "Portfolio category shelf lead asset: Paintings (13 pieces)",
+    "bytes": 80344,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_drPyORBxTufnY2/original/beforethedayidie-720x521.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--beforethedayidie.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (It's 2008 and you're watching MTV): Before the day i die",
+    "bytes": 52994,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_eHQSMcGxvemkt6/original/checkuponit-720x522.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--checkuponit.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (It's 2008 and you're watching MTV): Check up on it",
+    "bytes": 16758,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_gIVze9yXls76S7/original/crankdat-720x516.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--crankdat.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (It's 2008 and you're watching MTV): Crank Dat",
+    "bytes": 51902,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ZvPjyLxkSl17Iv/original/doyourememberthetime-720x520.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--doyourememberthetime.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (It's 2008 and you're watching MTV): Do you remember the time?",
+    "bytes": 65040,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_DGAEt1rJt14HKV/original/heyah-720x521.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--heyah.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (It's 2008 and you're watching MTV): Heyah!",
+    "bytes": 45986,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_RuuabQ5lqkNQns/original/ivegot5passportsimnevergoingtojail-720x523.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--ivegot5passportsimnevergoingtojail.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (It's 2008 and you're watching MTV): I've got 5 passports i'm never going to jail.",
+    "bytes": 41454,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_DppUkfoyayO53P/original/intlplayasanthem-720x519.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--intlplayasanthem.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (It's 2008 and you're watching MTV): Intl' Playas Anthem",
+    "bytes": 48404,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_yxtf6YT9WBIT8P/original/o-720x524.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--o.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (It's 2008 and you're watching MTV): O",
+    "bytes": 43356,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_wkXfVwjudwmxUs/original/lmerib-523x720.webp",
+    "rel_path": "artworks/the-beautiful-game--lmerib.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (The Beautiful Game): Al-Maghrib",
+    "bytes": 20876,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_2HGb3Wj2MGzU1h/original/blb-524x720.webp",
+    "rel_path": "artworks/the-beautiful-game--blb.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (The Beautiful Game): bɔɔlbɔ",
+    "bytes": 67866,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_PenO4PMCbyo8s6/original/burkinafaso-522x720.webp",
+    "rel_path": "artworks/the-beautiful-game--burkinafaso.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (The Beautiful Game): Burkina Faso",
+    "bytes": 39104,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Nk5LPewSy1CaRH/original/caboverde-523x720.webp",
+    "rel_path": "artworks/the-beautiful-game--caboverde.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (The Beautiful Game): Cabo Verde",
+    "bytes": 40110,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_72EZYMpzbxKOqO/original/cameroun-524x720.webp",
+    "rel_path": "artworks/the-beautiful-game--cameroun.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (The Beautiful Game): Cameroun",
+    "bytes": 21840,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Jq1CPdvbwEkxeD/original/ctedivoire-521x720.webp",
+    "rel_path": "artworks/the-beautiful-game--ctedivoire.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (The Beautiful Game): Côte d'Ivoire",
+    "bytes": 23504,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_xVdfZxv2MmelYx/original/dzayer-524x720.webp",
+    "rel_path": "artworks/the-beautiful-game--dzayer.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (The Beautiful Game): Dzayer",
+    "bytes": 49052,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_NyAdxFuQXQprLX/original/ojude-oba-524x720.webp",
+    "rel_path": "artworks/unlisted-paintings--ojude-oba.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Unlisted Paintings): Ojude Oba",
+    "bytes": 106812,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_olzr0tUFZjkXAk/original/abiamoodeorun-405x720.webp",
+    "rel_path": "artworks/unlisted-paintings--abiamoodeorun.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Unlisted Paintings): Abiamo Ode Orun",
+    "bytes": 75048,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_155zEPmbszgMZo/original/bam-720x520.webp",
+    "rel_path": "artworks/unlisted-paintings--bam.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Unlisted Paintings): Bam",
+    "bytes": 110832,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_WxIzrS49brtMLg/original/cosimmachristianandiwalkinthebloodofjesus-720x524.webp",
+    "rel_path": "artworks/unlisted-paintings--cosimmachristianandiwalkinthebloodofjesus.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Unlisted Paintings): Cos imma Christian and i walk in the blood of Jesus",
+    "bytes": 50544,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Zm4UsyK9VOwPFl/original/firedrill-720x523.webp",
+    "rel_path": "artworks/unlisted-paintings--firedrill.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Unlisted Paintings): Fire Drill",
+    "bytes": 59998,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_mCzxu5Sn32sPaK/original/friday-523x720.webp",
+    "rel_path": "artworks/unlisted-paintings--friday.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Unlisted Paintings): Friday",
+    "bytes": 56918,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_NVAKlhOmJD0z5h/original/go-slow-538x720.webp",
+    "rel_path": "artworks/unlisted-paintings--go-slow.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Unlisted Paintings): Go slow",
+    "bytes": 69686,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_upkzn373oHzyy8/original/isale-eko-435x720.webp",
+    "rel_path": "artworks/unlisted-paintings--isale-eko.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Unlisted Paintings): Isale Eko",
+    "bytes": 50436,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_3ab25baf5e06491d931a07d475bbe33a/original/rye%20lane-1-720x521.webp",
+    "rel_path": "artworks/movie-night--rye-lane.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Movie Night): Rye Lane",
+    "bytes": 56710,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_abf7e21301e94a469c1c5ea000bce1fc/original/Boys%20n%20da%20hood-1-523x720.webp",
+    "rel_path": "artworks/movie-night--boy-n-da-hood.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Movie Night): Boy n da Hood",
+    "bytes": 68322,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_faf24afcaa1842109d99ed1aac9d4bb4/original/odysseyy-1-720x523.webp",
+    "rel_path": "artworks/movie-night--odyssey.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Movie Night): Odyssey",
+    "bytes": 51046,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_sEYlKO0bOLirF1/original/letitallworkout-720x522.webp",
+    "rel_path": "artworks/sunday-freestyles--letitallworkout.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Sunday Freestyles): Let it all Work out",
+    "bytes": 67056,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_kwM3dkqtHxPGqW/original/matchweek1-720x523.webp",
+    "rel_path": "artworks/sunday-freestyles--matchweek1.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Sunday Freestyles): Match week 1",
+    "bytes": 74722,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_PtFNQUeH1wqhgc/original/ryelane-720x525.webp",
+    "rel_path": "artworks/sunday-freestyles--ryelane.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Sunday Freestyles): Rye Lane",
+    "bytes": 54594,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_zml7pxqvywd7L1/original/thegardner-522x720.webp",
+    "rel_path": "artworks/sunday-freestyles--thegardner.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Sunday Freestyles): The Gardner",
+    "bytes": 48114,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_5zjHPqGGsw11Fo/original/thesestreetsareourown-720x522.webp",
+    "rel_path": "artworks/sunday-freestyles--thesestreetsareourown.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Sunday Freestyles): These Streets Are our Own",
+    "bytes": 80332,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_LBes3ZGpTeO9hD/original/dapofchampions-527x720.webp",
+    "rel_path": "artworks/sunday-freestyles--dapofchampions.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Sunday Freestyles): Dap of Champions",
+    "bytes": 35304,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_EghURKIQoBph10/original/sufferingfromsuccess-524x720.webp",
+    "rel_path": "artworks/sunday-freestyles--sufferingfromsuccess.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Sunday Freestyles): Suffering from success",
+    "bytes": 45410,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_GDS2pgohUoCa2f/original/case-022-524x720.webp",
+    "rel_path": "artworks/adumadan--case-022.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Adumadan): Case 022",
+    "bytes": 52316,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_05FhdxHI9B4Nlv/original/case-023-524x720.webp",
+    "rel_path": "artworks/adumadan--case-023.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Adumadan): Case 023",
+    "bytes": 55220,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_7eSIaj8QnqkmSm/original/case-024-524x720.webp",
+    "rel_path": "artworks/adumadan--case-024.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Adumadan): Case 024",
+    "bytes": 23690,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Nze7DgwNuIc39L/original/case-025-524x720.webp",
+    "rel_path": "artworks/adumadan--case-025.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Adumadan): Case 025",
+    "bytes": 19928,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_vv88tnZk61S2tQ/original/case-027-524x720.webp",
+    "rel_path": "artworks/adumadan--case-027.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Adumadan): Case 027",
+    "bytes": 18998,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_1YDL2gdJBAp0e6/original/case-028-524x720.webp",
+    "rel_path": "artworks/adumadan--case-028.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Adumadan): Case 028",
+    "bytes": 42700,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_lyM440YTeAmpEe/original/case-001-524x720.webp",
+    "rel_path": "artworks/adumadan--case-001.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Adumadan): Case 001",
+    "bytes": 35624,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_P5q0Sy5pHG6UGu/original/case-002-524x720.webp",
+    "rel_path": "artworks/adumadan--case-002.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Adumadan): Case 002",
+    "bytes": 19996,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_hdlufFzRFTTMc3/original/s2670dyglaest4mnalkqxwnjek-524x720.webp",
+    "rel_path": "artworks/hros--s2670dyglaest4mnalkqxwnjek.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (HROS): BSHP",
+    "bytes": 67634,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_9wdL6pLEI7MXnm/original/t2659mo8nnj6bbjdqfimiv3bm6-524x720.webp",
+    "rel_path": "artworks/hros--t2659mo8nnj6bbjdqfimiv3bm6.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (HROS): Catty",
+    "bytes": 11374,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_aMxCBbZlO5vkgP/original/daywalker-524x720.webp",
+    "rel_path": "artworks/hros--daywalker.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (HROS): Day Walker",
+    "bytes": 18404,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_kv3uojRU5no3B4/original/v2659fxyhooyomv3okhtvafaga-524x720.webp",
+    "rel_path": "artworks/hros--v2659fxyhooyomv3okhtvafaga.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (HROS): Electric",
+    "bytes": 53876,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_2D2RLmBbn2Bn22/original/k26593mrdc0bsentf4bjvnimq3-524x720.webp",
+    "rel_path": "artworks/hros--k26593mrdc0bsentf4bjvnimq3.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (HROS): Invincible",
+    "bytes": 23962,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_JvI6wrihWt36dy/original/t2659ohyyaep51runruz9wm4ek-524x720.webp",
+    "rel_path": "artworks/hros--t2659ohyyaep51runruz9wm4ek.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (HROS): Lightening",
+    "bytes": 81302,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Uj7tcPTiYzkIe1/original/v2670cim5b6z8zpsryr0cio6ra-524x720.webp",
+    "rel_path": "artworks/hros--v2670cim5b6z8zpsryr0cio6ra.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (HROS): pUNk",
+    "bytes": 17928,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_P9tyDlMT5Po8aM/original/u2670asrpdams2j7mgnt65bp6y-524x720.webp",
+    "rel_path": "artworks/hros--u2670asrpdams2j7mgnt65bp6y.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (HROS): Samurai",
+    "bytes": 21784,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_FmDlSnxLr4XxD6/original/carnaval-523x720.webp",
+    "rel_path": "artworks/dnce--carnaval.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (DNCE): Carnaval",
+    "bytes": 104646,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_L3NIZWHVMuYrhy/original/duttywyne-518x720.webp",
+    "rel_path": "artworks/dnce--duttywyne.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (DNCE): Dutty wyne",
+    "bytes": 58196,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_5F7Rh63gxCdjVM/original/faaji-524x720.webp",
+    "rel_path": "artworks/dnce--faaji.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (DNCE): Faaji",
+    "bytes": 96312,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_kDwjWs72etqDr6/original/lifeoftheparty-523x720.webp",
+    "rel_path": "artworks/dnce--lifeoftheparty.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (DNCE): Life of the Party",
+    "bytes": 54910,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_zU2odTeKl3gJwX/original/nottinhill-522x720.webp",
+    "rel_path": "artworks/dnce--nottinhill.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (DNCE): Nottin' Hill",
+    "bytes": 67388,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_4jb54CSFe5Abwj/original/r2677kl2mkdokzxmwv6mjmsbeb-518x720.webp",
+    "rel_path": "artworks/dnce--r2677kl2mkdokzxmwv6mjmsbeb.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (DNCE): Princesa",
+    "bytes": 83112,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_EfDwxBbMpZP2Rz/original/riddim-720x521.webp",
+    "rel_path": "artworks/dnce--riddim.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (DNCE): Riddim",
+    "bytes": 32232,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Y6CsKk6Y1E5D6R/original/thedanceidancedlastnightwasnotenough-521x720.webp",
+    "rel_path": "artworks/dnce--thedanceidancedlastnightwasnotenough.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (DNCE): The dance i danced last night was not enough",
+    "bytes": 43378,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_rchqC8k6lYTdgY/original/mumsy-522x720.webp",
+    "rel_path": "artworks/mthr--mumsy.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (MTHR): Mumsy",
+    "bytes": 53048,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_vRLJvQKw9VxtiB/original/abiamo-524x720.webp",
+    "rel_path": "artworks/mthr--abiamo.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (MTHR): Abiamo",
+    "bytes": 14804,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_5JiK1by8P4tvzn/original/iya-523x720.webp",
+    "rel_path": "artworks/mthr--iya.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (MTHR): Iya",
+    "bytes": 27546,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_amsF88FvxMqf7A/original/iyabeji-524x720.webp",
+    "rel_path": "artworks/mthr--iyabeji.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (MTHR): Iya 'Beji",
+    "bytes": 50090,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_oKKH7tbjzqaRu7/original/iyabejiii-522x720.webp",
+    "rel_path": "artworks/mthr--iyabejiii.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (MTHR): Iya 'Beji ii",
+    "bytes": 40320,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_te4FMJlsJvTBGc/original/iyaniwura-521x720.webp",
+    "rel_path": "artworks/mthr--iyaniwura.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (MTHR): Iya ni wura",
+    "bytes": 20580,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_HhRdrcXes4v8k9/original/mothercomestolondon-524x720.webp",
+    "rel_path": "artworks/mthr--mothercomestolondon.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (MTHR): Mother comes to London",
+    "bytes": 99182,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_aurbb0zwxm4C1u/original/mthrofdayear-522x720.webp",
+    "rel_path": "artworks/mthr--mthrofdayear.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (MTHR): Mthr Of Da Year",
+    "bytes": 77452,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ZGuH4UTgHUhSWh/original/76-518x720.webp",
+    "rel_path": "artworks/blck--76.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (BLCK): '76",
+    "bytes": 79106,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_04TpqXQ0YMHtHb/original/bourgie-521x720.webp",
+    "rel_path": "artworks/blck--bourgie.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (BLCK): Bourgie",
+    "bytes": 36890,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_R2Mu9Pw9qNVkCC/original/dacookout-720x520.webp",
+    "rel_path": "artworks/blck--dacookout.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (BLCK): Da Cookout",
+    "bytes": 54046,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_8hOWyWTcatIb90/original/daddynewyork-523x720.webp",
+    "rel_path": "artworks/blck--daddynewyork.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (BLCK): Daddy New York",
+    "bytes": 79864,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_rGruTzpqRKJrIw/original/dripin-525x720.webp",
+    "rel_path": "artworks/blck--dripin.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (BLCK): Dripin",
+    "bytes": 56388,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_JOWle9CN4moFTE/original/finesse-521x720.webp",
+    "rel_path": "artworks/blck--finesse.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (BLCK): Finesse",
+    "bytes": 45900,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_fXQQUDUlHwZXwq/original/gradu8-525x720.webp",
+    "rel_path": "artworks/blck--gradu8.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (BLCK): Gradu8",
+    "bytes": 56302,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_wsvzimUoVwsIEH/original/hipandhop-521x720.webp",
+    "rel_path": "artworks/blck--hipandhop.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (BLCK): Hip and Hop",
+    "bytes": 47642,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_6orzBnarVWcOUC/original/fromlagoswithlove001-524x720.webp",
+    "rel_path": "artworks/from-lagos-with-love--fromlagoswithlove001.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (From lagos, with love): From Lagos, with love. 001",
+    "bytes": 77156,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_HGsxoY5Y24JHgi/original/fromlagoswithlove002-524x720.webp",
+    "rel_path": "artworks/from-lagos-with-love--fromlagoswithlove002.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (From lagos, with love): From Lagos, with love. 002",
+    "bytes": 106276,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_k8yFsGOnzAyy8v/original/fromlagoswithlove003-524x720.webp",
+    "rel_path": "artworks/from-lagos-with-love--fromlagoswithlove003.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (From lagos, with love): From Lagos, with love. 003",
+    "bytes": 83230,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_094rWfb9mrt0A6/original/o26165alxdivknkqzok7y1lfzf-524x720.webp",
+    "rel_path": "artworks/from-lagos-with-love--o26165alxdivknkqzok7y1lfzf.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (From lagos, with love): From Lagos, with love. 004",
+    "bytes": 103540,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_bXo1WIWvyjJoeA/original/givethistoyourlover001-524x720.webp",
+    "rel_path": "artworks/from-lagos-with-love--givethistoyourlover001.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (From lagos, with love): Give this to your lover. 001",
+    "bytes": 23244,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_vbhyJRbIPYXtmw/original/givethistoyourlover002-524x720.webp",
+    "rel_path": "artworks/from-lagos-with-love--givethistoyourlover002.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (From lagos, with love): Give this to your lover. 002",
+    "bytes": 43726,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_NjiUSdi2feB7v8/original/a2616amz3u8dxwutmhzdimbw6s-524x720.webp",
+    "rel_path": "artworks/from-lagos-with-love--a2616amz3u8dxwutmhzdimbw6s.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (From lagos, with love): Give this to your lover. 003",
+    "bytes": 64360,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_2EOu7HAt9Xows3/original/givethistoyourlover004-524x720.webp",
+    "rel_path": "artworks/from-lagos-with-love--givethistoyourlover004.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (From lagos, with love): Give this to your lover. 004",
+    "bytes": 21794,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ct9E2YGP0eUhEM/original/homeservice2k-524x720.webp",
+    "rel_path": "artworks/kamoru-vs-the-world--homeservice2k.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Kamoru Vs The World): Home Service, 2k",
+    "bytes": 71812,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Fsxy8M3RVqO1Nn/original/b2610jwzdgzomn1sma7ogovxzx-510x720.webp",
+    "rel_path": "artworks/kamoru-vs-the-world--b2610jwzdgzomn1sma7ogovxzx.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Kamoru Vs The World): All Area Boys Go to Heaven i",
+    "bytes": 69374,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_d7N6PfUnkV2Ec4/original/allareaboysgotoheavenii-524x720.webp",
+    "rel_path": "artworks/kamoru-vs-the-world--allareaboysgotoheavenii.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Kamoru Vs The World): All Area Boys Go to Heaven ii",
+    "bytes": 87448,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_JLoTnk3aJ26fEv/original/alwaysguiding-525x720.webp",
+    "rel_path": "artworks/kamoru-vs-the-world--alwaysguiding.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Kamoru Vs The World): Always guiding",
+    "bytes": 78428,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_x2fsLuUbztZ6sP/original/awonboys-524x720.webp",
+    "rel_path": "artworks/kamoru-vs-the-world--awonboys.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Kamoru Vs The World): Awon boys",
+    "bytes": 62876,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_l8usxz2eod2lSl/original/customer-dada-524x720.webp",
+    "rel_path": "artworks/kamoru-vs-the-world--customer-dada.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Kamoru Vs The World): Customer Dada",
+    "bytes": 99218,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ppx1jxJrKfKLPf/original/eleniyan-524x720.webp",
+    "rel_path": "artworks/kamoru-vs-the-world--eleniyan.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Kamoru Vs The World): Eleniyan",
+    "bytes": 90884,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_poRxjDTD4sxd57/original/fineboywasiu-524x720.webp",
+    "rel_path": "artworks/kamoru-vs-the-world--fineboywasiu.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Kamoru Vs The World): Fine Boy Wasiu",
+    "bytes": 61150,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_rE4iYAWaObGag7/original/channelgreeni-524x720.webp",
+    "rel_path": "artworks/channels--channelgreeni.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Channels): Channel Green I",
+    "bytes": 109010,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_YZhQcEmg3Z325M/original/channelgreenii-524x720.webp",
+    "rel_path": "artworks/channels--channelgreenii.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Channels): Channel Green II",
+    "bytes": 83508,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_BnmEWBywzMole8/original/channelgreeniii-524x720.webp",
+    "rel_path": "artworks/channels--channelgreeniii.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Channels): Channel Green III",
+    "bytes": 105818,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_kiJIldcUZtjLf4/original/channelindigoii-540x720.webp",
+    "rel_path": "artworks/channels--channelindigoii.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Channels): Channel Indigo I",
+    "bytes": 36994,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_MqCnCLHaE4Myws/original/channelindigoii2-540x720.webp",
+    "rel_path": "artworks/channels--channelindigoii2.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Channels): Channel Indigo II",
+    "bytes": 40610,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_81HRf3sE3uDRPa/original/channelindigoiii-540x720.webp",
+    "rel_path": "artworks/channels--channelindigoiii.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Channels): Channel Indigo III",
+    "bytes": 46748,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ySWfWhroeCotVV/original/channelindigoiv-540x720.webp",
+    "rel_path": "artworks/channels--channelindigoiv.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Channels): Channel Indigo IV",
+    "bytes": 36760,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_46QMZcxoDee38O/original/channelindigov-524x720.webp",
+    "rel_path": "artworks/channels--channelindigov.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Channels): Channel Indigo V",
+    "bytes": 29152,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_b5Z6tqyzwrocUZ/original/y2670emrjplyi1bi8oh3pzcht4-524x720.webp",
+    "rel_path": "artworks/e--y2670emrjplyi1bi8oh3pzcht4.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (è): Alté",
+    "bytes": 39336,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_8KKBoV409bo37h/original/x2670mnqjeaaxi4w0sifbjovma-522x720.webp",
+    "rel_path": "artworks/e--x2670mnqjeaaxi4w0sifbjovma.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (è): Angeliqué",
+    "bytes": 47602,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_u40QUagzsuxPgZ/original/cultur-522x720.webp",
+    "rel_path": "artworks/e--cultur.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (è): Culturé",
+    "bytes": 62692,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_qPoYqaWNWkOVFM/original/dlicate-524x720.webp",
+    "rel_path": "artworks/e--dlicate.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (è): Délicate",
+    "bytes": 46306,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ZaVCngpnx90z1Q/original/exquisite-524x720.webp",
+    "rel_path": "artworks/e--exquisite.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (è): Exquisité",
+    "bytes": 79042,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_XusATbbaYczXWd/original/p26703pu205ozie3rleundtnmv-522x720.webp",
+    "rel_path": "artworks/e--p26703pu205ozie3rleundtnmv.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (è): Héat",
+    "bytes": 20140,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_13fba55f2e0f44e69504f1b41b6e3297/original/under%20the%20moonlight-720x524.webp",
+    "rel_path": "artworks/we-glow-different--untitled003-copy.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (We glow different): under the moonlight",
+    "bytes": 35678,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_b9fea3bf49e4446f91bd5496ceec0c2b/original/we%20glow%20different-1-521x720.webp",
+    "rel_path": "artworks/we-glow-different--we-glow-different.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (We glow different): we glow different",
+    "bytes": 45310,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_bc47f88151f3411dbe2964a9d7e5873e/original/so%2C%20please%20don't%20stop%20the%20music-1-524x720.webp",
+    "rel_path": "artworks/we-glow-different--so-please-dont-stop-the-music.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (We glow different): so, please don't stop the music",
+    "bytes": 44190,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_f6f57931b2fd40149929ae00e91bf887/original/keep%20playing%20my%20favorite%20record-1-517x720.webp",
+    "rel_path": "artworks/we-glow-different--keep-playing-my-favourite-record.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (We glow different): keep playing my favourite record",
+    "bytes": 51088,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_25bcaeeff6b1481d832d6cb8e9a6a5e5/original/all%20night%20long-1-520x720.webp",
+    "rel_path": "artworks/we-glow-different--all-night-long.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (We glow different): all night long",
+    "bytes": 40714,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_fb1078eca778490d915b9d1423cae02f/original/flow-4-524x720.webp",
+    "rel_path": "artworks/flow--1.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Flow): Flow 1",
+    "bytes": 54378,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_9d98a147641b4ab38100867990ee7d18/original/flow-02-524x720.webp",
+    "rel_path": "artworks/flow--flow-2.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Flow): Flow 2",
+    "bytes": 58136,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_b171198b2ea949df9f8a13aa6253b5c3/original/flow-03-524x720.webp",
+    "rel_path": "artworks/flow--flow-3.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Flow): Flow 3",
+    "bytes": 35234,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_fa37efe2321347bcba361b2faf4a47b2/original/flow-04-524x720.webp",
+    "rel_path": "artworks/flow--flow-4.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Flow): Flow 4",
+    "bytes": 30908,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_9ab3595d84714d0996be4356a72c8749/original/flow-05-524x720.webp",
+    "rel_path": "artworks/flow--flow-5.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Flow): Flow 5",
+    "bytes": 44822,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_649115595b7c40a7bedc10c828442ec6/original/flow-06-524x720.webp",
+    "rel_path": "artworks/flow--flow-6.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Flow): Flow 6",
+    "bytes": 76748,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_bd11e38d0b284f96b9cc7b59de3efb09/original/flow-10-524x720.webp",
+    "rel_path": "artworks/flow--flow-7.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Flow): Flow 7",
+    "bytes": 36064,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_29cb764192fa42ab964ed521d0b83382/original/Nottinham%20Forest%20VS%20Arsenal-523x720.webp",
+    "rel_path": "artworks/match-day-2627--nottingham-forest-vs-arsenal.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Match day - 26/27): Nottingham Forest vs Arsenal",
+    "bytes": 68310,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_09de69c1f633420688dd4cb64b497397/original/Twas%20christmas%20and%20everybody%20was%20home-720x524.webp",
+    "rel_path": "artworks/keresimesi-christmas--twas-christmas-and-everybody-was-home.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Keresimesi (Christmas)): Twas christmas and everybody was home",
+    "bytes": 75022,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_b1596a0c249b4cd28ce6f021f45e3bcf/original/Christmas%20dress-524x720.webp",
+    "rel_path": "artworks/keresimesi-christmas--christmas-dress.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Keresimesi (Christmas)): Christmas Dress",
+    "bytes": 30450,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_340d442a5c084603887b61aeeb0e81bf/original/Tis%20the%20season-522x720.webp",
+    "rel_path": "artworks/keresimesi-christmas--tis-the-season.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Keresimesi (Christmas)): Tis the season",
+    "bytes": 53796,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_8d4b0103ddf84a9ab23c02cbc477e9ac/original/Jingle%20Belle-519x720.webp",
+    "rel_path": "artworks/keresimesi-christmas--jingle-belle.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Keresimesi (Christmas)): Jingle Belle",
+    "bytes": 21318,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ba90de2d11e745168c29c970b5c249a7/original/Lonely%20Christmas-522x720.webp",
+    "rel_path": "artworks/keresimesi-christmas--lonely-christmas.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Keresimesi (Christmas)): Lonely Christmas",
+    "bytes": 33250,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_6747014e7fe240b5b215e107ddfa85eb/original/Aquarius-521x720.webp",
+    "rel_path": "artworks/star-signs--aquarius-01.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Star Signs): Aquarius 01",
+    "bytes": 19692,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_1d4a45e7f2664535a4deb8ae13c230f7/original/Pisces-520x720.webp",
+    "rel_path": "artworks/star-signs--pisces-01.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Star Signs): Pisces 01",
+    "bytes": 41952,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_dccb4ca035864fe2adbf212447b79fdf/original/Aries-521x720.webp",
+    "rel_path": "artworks/star-signs--aries-01.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Star Signs): Aries 01",
+    "bytes": 27912,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_e0927f2a755d4722aa17c481742d17e3/original/Taurus-523x720.webp",
+    "rel_path": "artworks/star-signs--taurus-01.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Star Signs): Taurus 01",
+    "bytes": 41758,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_990d14ff5540498d8c6f9eaba739a866/original/Gemini-520x720.webp",
+    "rel_path": "artworks/star-signs--gemini.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Star Signs): Gemini 01",
+    "bytes": 33670,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ba1fa3010e764967935845845dee9368/original/Cancer-524x720.webp",
+    "rel_path": "artworks/star-signs--alamayowa-gmail-com.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Star Signs): Cancer 01",
+    "bytes": 61534,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_28c31c3d9da24303a2ee8f067a97f5f2/original/leo-523x720.webp",
+    "rel_path": "artworks/star-signs--leo.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Star Signs): Leo",
+    "bytes": 47064,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_6b998972a1da4fc98598d37672b4bb44/original/virgo-525x720.webp",
+    "rel_path": "artworks/star-signs--virgo.webp",
+    "category": "artwork-rotunda",
+    "role": "Rotunda & Shop print (Star Signs): Virgo",
+    "bytes": 23078,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_ZwPoXt7qGU2WlA/original/paperplanes-720x522.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--paperplanes.webp",
+    "category": "artwork-mtv",
+    "role": "MTV Collection print: Paper Planes",
+    "bytes": 67686,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_Yf9tVje6jGADMx/original/stillinluv-720x517.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--stillinluv.webp",
+    "category": "artwork-mtv",
+    "role": "MTV Collection print: Still in Luv",
+    "bytes": 16312,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_mnWNQ3zz2wcgZd/original/thrilla-720x519.webp",
+    "rel_path": "artworks/its-2008-and-youre-watching-mtv--thrilla.webp",
+    "category": "artwork-mtv",
+    "role": "MTV Collection print: Thrilla",
+    "bytes": 38692,
+    "contentType": "image/webp",
+    "valid": true
+  },
+  {
+    "url": "https://cdn.tbpdev.com/st_A0uTEvsZCS9Sy2/media/md_drPyORBxTufnY2/original/beforethedayidie-1920x1389.webp",
+    "rel_path": "artworks/pdp-beforethedayidie-1920x1389.webp",
+    "category": "artwork-pdp-hires",
+    "role": "High-res PDP & 3D Frame/Jigsaw texture: Before the day i die (1920x1389)",
+    "bytes": 438840,
+    "contentType": "image/webp",
+    "valid": true
+  }
+]
