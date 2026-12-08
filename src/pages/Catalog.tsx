@@ -1,101 +1,130 @@
-import { Link, useParams, useSearchParams } from 'react-router-dom'
+import { Link, useLocation, useParams, useSearchParams } from 'react-router-dom'
 import { resolveAssetUrl } from '../lib/assets'
 import { useData } from '../lib/data'
 import { formatPrice } from '../lib/currency'
 import { useStore } from '../state/store'
+import {
+  CatalogueRow,
+  EditorialList,
+  type CatalogueItem,
+} from '../components/gallery/IndexListView'
+import {
+  GallerySwitch,
+  useGalleryMode,
+} from '../components/gallery/GallerySwitch'
+import ClotheslineScene from '../components/shop/ClotheslineScene'
+import { Missing } from './Studio'
 
-export default function Catalog({
-  index = false,
-  shop = false,
-}: {
-  index?: boolean
-  shop?: boolean
-}) {
-  const catalog = useData('shop-prints-catalog')
+function PuzzleCatalogue() {
   const entries = useData('search-index').entries
   const { currency } = useStore()
-  const { collection, category } = useParams()
-  const [params, setParams] = useSearchParams()
-  const slug = collection ?? params.get('collection')
-  const current = catalog.collections.find((c) => c.slug === slug)
-  const list = params.get('view') === 'list'
-  const filters = (entry: (typeof entries)[number]) =>
-    entry.group === 'shop' &&
-    entry.href.startsWith(
-      '/shop/' + (category ?? 'prints') + '/' + (slug ? slug + '/' : ''),
-    )
-  const rows =
-    current || category
-      ? entries.filter(filters).map((entry) => ({
-          title: entry.title,
-          href: entry.href,
-          image: entry.thumb,
-          note:
-            entry.price !== null
-              ? formatPrice(entry.price, currency)
-              : entry.kind,
-        }))
-      : catalog.runs.covers.map((cover) => ({
-          title: cover.title,
-          href: cover.href,
-          image: cover.image.src,
-          note: cover.caption,
-        }))
+  const puzzles = entries.filter(
+    (entry) =>
+      entry.href.startsWith('/shop/jigsaw-puzzles/') && entry.group === 'shop',
+  )
   return (
-    <main className="catalog page">
-      <header className="page-heading">
-        <div>
-          {current && (
-            <Link className="text-cta" to="/shop/prints">
-              ← All collections
-            </Link>
-          )}
-          <h1>
-            {current?.title ??
-              (slug
-                ? 'Collection not found'
-                : index
-                  ? 'Index'
-                  : (category?.replaceAll('-', ' ') ??
-                    (shop ? 'Shop' : 'Prints')))}
-          </h1>
-          {current && <p>{current.description}</p>}
-        </div>
-        {index && (
-          <div className="view-switch static">
-            <button aria-pressed={!list} onClick={() => setParams({})}>
-              Grid
-            </button>
-            <button
-              aria-pressed={list}
-              onClick={() => setParams({ view: 'list' })}
-            >
-              List
-            </button>
-          </div>
-        )}
-      </header>
-      {shop && (
-        <nav className="category-links">
-          <Link to="/shop/prints">Prints</Link>
-          <Link to="/shop/jigsaw-puzzles">Jigsaw puzzles</Link>
-          <Link to="/shop/shirts">T-shirts</Link>
-          <Link to="/shop/cases">Phone cases</Link>
-        </nav>
-      )}
-      {(!slug || current) && (
-        <div className={'art-grid ' + (list ? 'list' : '')}>
-          {rows.map((row) => (
-            <Link key={row.href} to={row.href}>
-              <img loading="lazy" src={resolveAssetUrl(row.image)} alt="" />
-              <div>
-                <h2>{row.title}</h2>
-                <span className="meta">{row.note}</span>
-              </div>
-            </Link>
-          ))}
-        </div>
-      )}
+    <main className="category-page">
+      <Link className="text-cta" to="/shop/all">
+        ← All wares
+      </Link>
+      <h1>Jigsaw Puzzles</h1>
+      <div className="puzzle-catalogue">
+        {puzzles.map((entry) => (
+          <Link to={entry.href} key={entry.id}>
+            <img loading="lazy" src={resolveAssetUrl(entry.thumb)} alt="" />
+            <h2>{entry.title}</h2>
+            <small>{formatPrice(entry.price ?? 7900, currency)}</small>
+          </Link>
+        ))}
+      </div>
     </main>
   )
+}
+
+function ShopCategories() {
+  return (
+    <main className="category-page">
+      <h1>All wares</h1>
+      <div className="wares-list">
+        <Link to="/shop/prints">
+          <h2>Prints</h2>
+          <span>On paper, signed</span>
+          <b>→</b>
+        </Link>
+        <Link to="/shop/jigsaw-puzzles">
+          <h2>Jigsaw Puzzles</h2>
+          <span>The same work, cut into card</span>
+          <b>→</b>
+        </Link>
+        <div>
+          <h2>Phone cases</h2>
+          <small>Not open yet</small>
+        </div>
+        <div>
+          <h2>Shirts</h2>
+          <small>Not open yet</small>
+        </div>
+      </div>
+    </main>
+  )
+}
+
+function PrintCatalogue() {
+  const catalog = useData('shop-prints-catalog')
+  const { currency } = useStore()
+  const { collection } = useParams()
+  const [query] = useSearchParams()
+  const slug = collection ?? query.get('collection')
+  const [mode, setMode] = useGalleryMode()
+  const current = catalog.collections.find(
+    (item) => item.slug.toLowerCase() === slug?.toLowerCase(),
+  )
+  if (slug && !current) return <Missing />
+  const runs: Record<string, typeof catalog.runs.byCollection.flow> =
+    catalog.runs.byCollection
+  const items: CatalogueItem[] = current
+    ? runs[current.slug].map((item) => ({
+        title: item.title,
+        href: item.href,
+        image: resolveAssetUrl(item.image.src),
+        ratio: item.image.ratio,
+        price: formatPrice(item.price, currency),
+      }))
+    : catalog.runs.covers.map((item) => ({
+        title: item.title,
+        href: item.href,
+        image: resolveAssetUrl(item.image.src),
+        ratio: item.image.ratio,
+        caption: item.caption,
+      }))
+  return (
+    <>
+      <GallerySwitch mode={mode} onChange={setMode} />
+      {mode === 'gallery' ? (
+        <ClotheslineScene
+          key={current?.slug ?? 'covers'}
+          items={items}
+          collection={current}
+        />
+      ) : (
+        <EditorialList>
+          <header className="shop-list-head">
+            {current && <Link to="/shop/prints">← All collections</Link>}
+            <h1>{current?.title ?? 'Prints'}</h1>
+            {current && <p>{current.description}</p>}
+          </header>
+          {items.map((item) => (
+            <CatalogueRow item={item} key={item.href} />
+          ))}
+        </EditorialList>
+      )}
+    </>
+  )
+}
+
+export default function Catalog() {
+  const category = useLocation().pathname.split('/')[2]
+  if (category === 'all') return <ShopCategories />
+  if (category === 'jigsaw-puzzles') return <PuzzleCatalogue />
+  return category === 'prints' ? <PrintCatalogue /> : <Missing />
 }

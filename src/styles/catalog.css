@@ -1,0 +1,198 @@
+.editorial-list {
+  max-width: 973px;
+  width: calc(100% - 2 * var(--gutter));
+  margin: 0 auto;
+  padding: 60px 0 80px;
+}
+.catalogue-section {
+  padding-top: 24px;
+}
+.catalogue-section + .catalogue-section {
+  margin-top: 3rem;
+}
+.catalogue-section > header {
+  display: flex;
+  align-items: baseline;
+  gap: 16px;
+  padding-bottom: 10px;
+  border-bottom: var(--hair);
+}
+.catalogue-section h2 {
+  font-size: clamp(22px, 2vw, 28.8px);
+}
+.catalogue-section small,
+.catalogue-section header a,
+.catalogue-label small,
+.catalogue-arrow,
+.category-page small {
+  font: 11px/1.5 var(--mono);
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--dim);
+}
+.catalogue-section header a {
+  margin-left: auto;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.catalogue-section header a:hover,
+.shop-list-head a:hover {
+  text-decoration: underline;
+}
+.catalogue-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(18px, 2.8vw, 40px);
+  padding: 23px 4px;
+  border-bottom: var(--hair);
+  transition: background 0.18s;
+}
+.catalogue-row:hover {
+  background: var(--panel);
+}
+.catalogue-image {
+  display: block;
+  width: min(38%, 368px);
+  height: auto;
+  flex-shrink: 0;
+  object-fit: contain;
+  mask: url('/assets/brand/reveal-edge.svg') 50% 0% / 100% 270% no-repeat;
+}
+.catalogue-image.is-revealed {
+  mask-position: 50% 100%;
+  transition: mask-position 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+.catalogue-label {
+  flex: 1;
+  font: 16.8px/1.5 var(--serif);
+  transition: transform 0.22s;
+}
+.catalogue-label small {
+  display: block;
+  margin-top: 5px;
+}
+.catalogue-price {
+  font: 18px/1 var(--display);
+}
+.catalogue-arrow {
+  min-width: 48px;
+  transition:
+    transform 0.22s,
+    color 0.22s;
+}
+.catalogue-price + .catalogue-arrow {
+  min-width: 0;
+}
+.catalogue-row:hover .catalogue-label,
+.catalogue-row:hover .catalogue-arrow {
+  transform: translateX(8px);
+}
+.catalogue-row:hover .catalogue-arrow {
+  color: var(--ink);
+}
+.shop-list-head {
+  border-bottom: var(--hair);
+  padding-bottom: 30px;
+}
+.shop-list-head h1,
+.category-page h1 {
+  font-size: clamp(34px, 4vw, 56px);
+  line-height: 1.02;
+}
+.shop-list-head a {
+  text-transform: uppercase;
+  color: var(--dim);
+  letter-spacing: 0.14em;
+}
+.shop-list-head p {
+  margin-top: 12px;
+  color: var(--dim);
+  max-width: 660px;
+}
+.category-page {
+  margin: auto;
+  max-width: 1330px;
+  padding: 58px var(--gutter) 80px;
+}
+.category-page > a + h1 {
+  margin-top: 14px;
+}
+.wares-list,
+.puzzle-catalogue {
+  margin-top: 30px;
+  border-top: var(--hair);
+}
+.wares-list > * {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  border-bottom: var(--hair);
+  padding: 24px 0;
+}
+.wares-list > div {
+  color: var(--dim);
+}
+.wares-list b {
+  margin-left: auto;
+  font-weight: 400;
+}
+.puzzle-catalogue {
+  padding-top: 24px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px 24px;
+}
+.puzzle-catalogue img {
+  width: 100%;
+  aspect-ratio: 5/6;
+  object-fit: cover;
+}
+.puzzle-catalogue h2 {
+  margin: 10px 0 4px;
+  font-size: 22px;
+}
+@media (max-width: 720px) {
+  .editorial-list {
+    padding-top: 62px;
+  }
+  .catalogue-section {
+    padding-top: 4px;
+  }
+  .catalogue-section header {
+    flex-wrap: wrap;
+    gap: 4px;
+  }
+  .catalogue-section h2 {
+    width: 100%;
+  }
+  .catalogue-row {
+    padding: 16px 0;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .catalogue-image {
+    width: 46%;
+  }
+  .catalogue-label {
+    line-height: 1.2;
+    font-size: 15px;
+  }
+  .catalogue-label small {
+    font-size: 9px;
+  }
+  .catalogue-arrow {
+    display: none;
+  }
+  .puzzle-catalogue {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px 12px;
+  }
+  .wares-list > * {
+    flex-wrap: wrap;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .catalogue-image {
+    mask: none;
+  }
+}

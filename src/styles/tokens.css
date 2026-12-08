@@ -13,45 +13,58 @@
   font-display: swap;
 }
 @font-face {
-  font-family: 'Kon Tiki Aloha JF';
+  font-family: 'kon-tiki-aloha-jf';
   src: url('/assets/fonts/kon-tiki-aloha-jf.woff2') format('woff2');
   font-weight: 400;
   font-display: swap;
 }
 :root {
-  --paper: #f5f3ee;
-  --wall: #f8f7f4;
-  --ink: #141414;
-  --muted: #6b6862;
-  --line: rgba(20, 20, 20, 0.12);
-  --panel: #f2f2f0;
-  --glass: rgba(242, 242, 240, 0.84);
-  --wash: rgba(20, 20, 20, 0.045);
-  --serif: Kalice, Georgia, serif;
-  --display: 'Kon Tiki Aloha JF', Impact, sans-serif;
-  --mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
-  --bar: 67px;
-  --gutter: clamp(16px, 1.8vw, 30px);
+  --bg: #f2f2f0;
+  --ink: #111110;
+  --dim: #686865;
+  --line: color-mix(in srgb, var(--ink) 14%, transparent);
+  --line-field: color-mix(in srgb, var(--ink) 55%, var(--bg));
+  --veil: color-mix(in srgb, var(--bg) 72%, transparent);
+  --panel: color-mix(in srgb, var(--ink) 4%, var(--bg));
+  --warn: #7a5f24;
+  --live: #17703c;
+  --error: #a40000;
+  --grain-blend: multiply;
+  --u: min(1px, 0.06944vw);
+  --bar-h: 67px;
+  --edge: clamp(0.9rem, 2vw, 1.6rem);
+  --serif: Kalice, 'Times New Roman', serif;
+  --display:
+    'kon-tiki-aloha-jf', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --mono: ui-monospace, 'SF Mono', Menlo, 'Roboto Mono', monospace;
+  --font-display: var(--display);
+  --font-body: var(--serif);
+  --font-mono: var(--mono);
+  --paper: var(--bg);
+  --wall: var(--bg);
+  --muted: var(--dim);
+  --glass: var(--veil);
+  --wash: color-mix(in srgb, var(--ink) 4%, transparent);
+  --bar: var(--bar-h);
+  --gutter: var(--edge);
   --hair: 1px solid var(--line);
   --radius: 4px;
+  --floor: #d3d1cb;
+  --near: #f4f3ef;
   --ceiling: #f0efeb;
-  --floor: #d3d1ca;
-  --near: #f5f4ef;
-  --gallery-hud: #141414;
+  --gallery-hud: var(--ink);
   color-scheme: light;
 }
 :root[data-theme='dark'] {
-  --paper: #0c0c0d;
-  --wall: #111113;
-  --ink: #f3f1ec;
-  --muted: #b0ada6;
-  --line: rgba(243, 241, 236, 0.17);
-  --panel: #181819;
-  --glass: rgba(20, 20, 22, 0.72);
-  --wash: rgba(255, 255, 255, 0.065);
-  --ceiling: #151922;
-  --floor: #2b2c31;
-  --near: #d1cfc9;
-  --gallery-hud: #f3f1ec;
+  --bg: #000000;
+  --ink: #ffffff;
+  --dim: #8a8a83;
+  --warn: #c9a961;
+  --live: #4ccf7f;
+  --error: #ff8a80;
+  --grain-blend: screen;
+  --floor: #2a2a2e;
+  --near: #e2e0da;
+  --ceiling: #11151f;
   color-scheme: dark;
 }

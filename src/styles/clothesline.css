@@ -1,0 +1,200 @@
+.clothesline {
+  height: calc(100svh - var(--bar));
+  min-height: 340px;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background: var(--bg);
+}
+.clothesline::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background-image: url('/assets/brand/grain-noise.svg');
+  opacity: 0.1;
+  mix-blend-mode: var(--grain-blend);
+}
+.line-stage,
+.line-wire {
+  position: absolute;
+  inset: 0;
+}
+.line-stage {
+  user-select: none;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.line-stage:active,
+.line-stage:active a {
+  cursor: grabbing;
+}
+.line-wire {
+  fill: none;
+  stroke: var(--dim);
+  opacity: 0.45;
+  stroke-width: 0.7px;
+  pointer-events: none;
+}
+.hanging-sheet {
+  display: block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 50% 0;
+}
+.hanging-sheet[hidden] {
+  display: none;
+}
+.hanging-sheet:before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: calc(50% - 3px);
+  height: inherit;
+  background: var(--ink);
+  width: 6px;
+  bottom: calc(100% - 25px);
+}
+.hanging-sheet img {
+  display: block;
+  width: 100%;
+  object-fit: contain;
+  pointer-events: none;
+}
+.line-counter,
+.line-caption p,
+.line-sway,
+.line-intro > a,
+.line-intro > div {
+  font: 11px/1.55 var(--mono);
+  letter-spacing: 0.14em;
+  color: var(--dim);
+  text-transform: uppercase;
+}
+.line-intro {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 24px;
+  text-align: center;
+  width: min(78%, 720px);
+  z-index: 3;
+  pointer-events: none;
+}
+.line-intro h1 {
+  font-size: clamp(24px, 3vw, 42px);
+}
+.line-intro > div {
+  margin: 15px auto 0;
+  max-width: 530px;
+  text-transform: none;
+  letter-spacing: 0.03em;
+  line-height: 1.7;
+  pointer-events: auto;
+}
+.line-intro a,
+.line-intro button {
+  pointer-events: auto;
+}
+.line-intro p {
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.line-intro button {
+  color: var(--ink);
+  border-bottom: 1px solid;
+}
+.line-intro.expanded > div {
+  background: var(--bg);
+  padding: 6px 12px;
+  max-height: 37svh;
+  overflow-y: auto;
+}
+.line-intro.expanded p {
+  display: block;
+}
+.line-caption,
+.line-counter {
+  position: absolute;
+  bottom: var(--gutter);
+  z-index: 3;
+}
+.line-caption {
+  left: var(--gutter);
+  max-width: min(45vw, 400px);
+}
+.line-caption h2 {
+  font-size: clamp(20px, 2.2vw, 31px);
+  line-height: 1.08;
+}
+.line-caption p {
+  margin-top: 10px;
+}
+.line-sway {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 17px;
+}
+.line-sway i {
+  width: 70px;
+  height: 2px;
+  background: var(--line);
+}
+.line-sway span {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: var(--ink);
+  transform-origin: left;
+}
+.line-counter {
+  right: var(--gutter);
+  text-align: right;
+}
+.line-counter p {
+  margin-bottom: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  gap: 8px;
+}
+.line-counter i {
+  display: inline-block;
+  width: 27px;
+  height: 1px;
+  background: currentColor;
+}
+@media (max-width: 720px) {
+  .line-caption {
+    bottom: 48px;
+    max-width: calc(100% - 2 * var(--gutter));
+  }
+  .line-caption h2 {
+    font-size: 20px;
+  }
+  .line-caption p {
+    max-width: 62vw;
+  }
+  .line-sway {
+    display: none;
+  }
+  .line-intro {
+    width: calc(100% - 30px);
+    top: 58px;
+  }
+  .line-intro h1 {
+    font-size: 25px;
+  }
+  .line-intro > div {
+    margin-top: 6px;
+  }
+  .hanging-sheet:before {
+    width: 5px;
+    bottom: calc(100% - 22px);
+  }
+}

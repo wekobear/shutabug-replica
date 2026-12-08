@@ -30,13 +30,6 @@ export default function HelpPopover() {
           <span>→</span>
         </a>
       ))}
-      <details>
-        <summary>Gallery controls</summary>
-        <p>
-          Scroll, drag or press ← and → to walk round. Click a painting to look
-          closer. Esc steps back or closes a panel. ⌘K or Ctrl K opens search.
-        </p>
-      </details>
     </section>
   )
 }

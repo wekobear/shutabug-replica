@@ -162,8 +162,9 @@ export function SignIn() {
     </main>
   )
 }
-export function Policy() {
-  const { type } = useParams()
+export function Policy({ page }: { page?: string }) {
+  const params = useParams()
+  const type = page ?? params.type
   const docs = useData('policies-html')
   if (type !== 'shipping' && type !== 'terms' && type !== 'privacy')
     return <Missing />

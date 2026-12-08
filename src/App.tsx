@@ -1,11 +1,17 @@
-import { Suspense, useLayoutEffect } from 'react'
-import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom'
+import { lazy, Suspense, useLayoutEffect } from 'react'
+import {
+  BrowserRouter,
+  Navigate,
+  Routes,
+  Route,
+  useLocation,
+} from 'react-router-dom'
 import { StoreProvider, useStore } from './state/store'
 import Header from './components/chrome/Header'
+import Newsletter from './components/chrome/Newsletter'
 import Footer from './components/chrome/Footer'
 import Gallery from './pages/Gallery'
 import Catalog from './pages/Catalog'
-import Product from './pages/Product'
 import {
   Info,
   Portfolio,
@@ -16,12 +22,12 @@ import {
   Missing,
 } from './pages/Studio'
 
+const Product = lazy(() => import('./pages/Product'))
+
 function Shell() {
   const { pathname } = useLocation()
   const { theme } = useStore()
-  const dark = theme
-    ? theme === 'dark'
-    : /^\/(index|info|shop\/jigsaw-puzzles)(\/|$)/.test(pathname)
+  const dark = theme === 'dark'
   useLayoutEffect(() => {
     document.documentElement.dataset.theme = dark ? 'dark' : 'light'
   }, [dark])
@@ -38,8 +44,14 @@ function Shell() {
         >
           <Routes>
             <Route path="/" element={<Gallery />} />
-            <Route path="/index" element={<Catalog index />} />
-            <Route path="/shop" element={<Catalog shop />} />
+            <Route
+              path="/index"
+              element={<Navigate replace to="/?view=list" />}
+            />
+            <Route
+              path="/shop"
+              element={<Navigate replace to="/shop/prints" />}
+            />
             <Route path="/shop/prints" element={<Catalog />} />
             <Route path="/shop/prints/:collection" element={<Catalog />} />
             <Route path="/shop/:category" element={<Catalog />} />
@@ -60,6 +72,14 @@ function Shell() {
             <Route path="/portfolio/:slug" element={<Portfolio />} />
             <Route path="/portfolio/:category/:slug" element={<Portfolio />} />
             <Route path="/wishlist" element={<Wishlist />} />
+            <Route path="/sign-in" element={<SignIn />} />
+            {['shipping', 'terms', 'privacy'].map((type) => (
+              <Route
+                key={type}
+                path={'/' + type}
+                element={<Policy page={type} />}
+              />
+            ))}
             <Route path="/signin" element={<SignIn />} />
             <Route path="/policies/:type" element={<Policy />} />
             <Route path="*" element={<Missing />} />
@@ -67,6 +87,7 @@ function Shell() {
         </Suspense>
       </div>
       <Footer />
+      <Newsletter />
     </>
   )
 }

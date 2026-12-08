@@ -1,7 +1,6 @@
 @import 'tailwindcss' source(none);
 @source "./";
 @import './styles/tokens.css';
-@import './styles/gallery.css';
 @import './styles/chrome.css';
 @import './styles/pages.css';
 
@@ -160,4 +159,44 @@ svg.lucide {
     transition-duration: 0.01ms !important;
     animation-duration: 0.01ms !important;
   }
+}
+
+h1,
+h2,
+h3,
+.display {
+  font-feature-settings:
+    'salt' 1,
+    'frac' 1;
+}
+body::after {
+  mix-blend-mode: var(--grain-blend);
+}
+.gallery-switch {
+  position: fixed;
+  top: calc(var(--bar-h) + 10px);
+  right: var(--edge);
+  z-index: 15;
+  display: flex;
+  padding: 3px;
+  background: var(--veil);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--line-field);
+  border-radius: 999px;
+}
+.gallery-switch button {
+  padding: 0 14px;
+  border-radius: 999px;
+  font: 11px/24px var(--mono);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--dim);
+}
+.gallery-switch [aria-pressed='true'] {
+  background: var(--ink);
+  color: var(--bg);
+}
+.room-loading {
+  height: calc(100svh - var(--bar-h));
+  background: var(--floor);
 }

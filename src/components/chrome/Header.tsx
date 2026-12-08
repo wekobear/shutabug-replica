@@ -156,7 +156,7 @@ export default function Header({ dark }: { dark: boolean }) {
           </Link>
           <Link
             className="icon"
-            to="/signin"
+            to="/sign-in"
             aria-label={user ? 'Your account' : 'Sign in'}
           >
             <UserRound />

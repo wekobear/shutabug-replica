@@ -3,8 +3,8 @@ import { loadData, type FxRates } from './data'
 export const currencies = [
   'USD',
   'GBP',
-  'EUR',
   'NGN',
+  'EUR',
   'ZAR',
   'KES',
   'SAR',

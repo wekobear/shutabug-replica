@@ -80,7 +80,7 @@ function useStoreValue() {
       const saved = JSON.parse(localStorage.getItem(key + '.overlay') || 'null')
       const supported = ['bag', 'search', 'help', 'currency', 'mobile']
       if (saved?.path === location.pathname && supported.includes(saved.name)) {
-        if (saved.name === 'mobile' && !matchMedia('(max-width:850px)').matches)
+        if (saved.name === 'mobile' && !matchMedia('(max-width:720px)').matches)
           return null
         return saved.name
       }

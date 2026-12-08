@@ -5,8 +5,7 @@ const available = new Set(__LOCAL_ASSET_PATHS__)
 const exact = new Map<string, string>()
 const media = new Map<string, string>()
 const names = new Map<string, string>()
-const fallback =
-  'artworks/its-2008-and-youre-watching-mtv--beforethedayidie.webp'
+const fallback = 'brand/unavailable.svg'
 
 function stem(path: string) {
   return (path.split('/').pop() ?? '')

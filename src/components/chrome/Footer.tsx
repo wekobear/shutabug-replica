@@ -11,26 +11,22 @@ export default function Footer() {
       </div>
       <div className="socials">
         {[
-          ['x', 'X', 'https://x.com/shutabug'],
-          ['instagram', 'Instagram', 'https://instagram.com/shuta.bug'],
-          ['tiktok', 'TikTok', 'https://tiktok.com/@shutabug'],
-        ].map(([icon, label, link]) => (
-          <a
-            href={link}
+          ['x', 'X'],
+          ['instagram', 'Instagram'],
+          ['tiktok', 'TikTok'],
+        ].map(([icon, label]) => (
+          <img
             key={icon}
-            aria-label={label}
-            target="_blank"
-            rel="noreferrer"
-          >
-            <img src={'/assets/brand/icon-social-' + icon + '.svg'} alt="" />
-          </a>
+            src={'/assets/brand/icon-social-' + icon + '.svg'}
+            alt={label}
+          />
         ))}
       </div>
       <nav aria-label="Footer">
-        <Link to="/index">Index</Link>
-        <Link to="/shop">Shop</Link>
+        <Link to="/">Index</Link>
+        <Link to="/shop/all">All wares</Link>
         {policyLinks.map((title) => (
-          <Link to={'/policies/' + title.toLowerCase()} key={title}>
+          <Link to={'/' + title.toLowerCase()} key={title}>
             {title}
           </Link>
         ))}

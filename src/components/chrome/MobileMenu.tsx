@@ -25,13 +25,11 @@ export default function MobileMenu() {
         </button>
       </div>
       <nav>
-        {navigation
-          .filter(([, href]) => href !== '/' && href !== '/portfolio')
-          .map(([title, href]) => (
-            <Link to={href} key={href} onClick={() => setOverlay(null)}>
-              {title}
-            </Link>
-          ))}
+        {navigation.map(([title, href]) => (
+          <Link to={href} key={href} onClick={() => setOverlay(null)}>
+            {title}
+          </Link>
+        ))}
         <button onClick={() => setOverlay('help')}>Help</button>
       </nav>
       <CurrencyMenu mobile />
