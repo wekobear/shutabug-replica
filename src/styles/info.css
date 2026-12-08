@@ -40,10 +40,10 @@
   width: min(850px, 78%);
   height: min(74svh, 780px);
   left: 50%;
-  top: 2.3svh;
+  top: 0.6svh;
   transform: translateX(-50%);
   opacity: calc(1 - var(--focus) * 0.84);
-  mask-image: linear-gradient(to bottom, #000 0 76%, transparent 98%);
+  mask-image: radial-gradient(ellipse 55% 93% at 50% 5%, var(--bg) 70%, transparent 98%);
 }
 .info-story {
   position: relative;
@@ -235,5 +235,25 @@
 @media (prefers-reduced-motion: reduce) {
   .client-track {
     animation-duration: 52s !important;
+  }
+}
+
+@media (min-width: 721px) {
+  .info-name {
+    position: absolute;
+    inset: 0;
+    filter: none;
+  }
+  .info-name span {
+    filter: blur(calc((1 - var(--focus)) * 5px));
+    opacity: calc(0.55 + 0.45 * var(--focus));
+  }
+  .info-name span:nth-child(n+2) {
+    top: calc(36svh - var(--bar-h));
+    filter: blur(calc((1 - var(--focus)) * 9px));
+    opacity: calc(0.22 + 0.78 * var(--focus));
+  }
+  .info-name span:last-child {
+    opacity: var(--focus);
   }
 }

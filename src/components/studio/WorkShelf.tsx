@@ -86,10 +86,20 @@ export function WorkShelf({
       return texture
     }
     const meshes = works.map(({ piece }, i) => {
+      const framed = !shelf && piece.kind === 'screen'
+      const ratio = framed ? 4 / 3 : piece.w / piece.h
       let face: THREE.Texture
       if (piece.face.kind === 'video') {
         const video = document.createElement('video')
         video.muted = video.loop = video.playsInline = true
+        if (framed) {
+          video.addEventListener('loadedmetadata', () => {
+            const sourceRatio = video.videoWidth / video.videoHeight
+            if (!sourceRatio) return
+            face.repeat.set(Math.min(1, ratio / sourceRatio), Math.min(1, sourceRatio / ratio))
+            face.offset.set((1 - face.repeat.x) / 2, (1 - face.repeat.y) / 2)
+          }, { once: true })
+        }
         video.src = resolveAssetUrl(piece.face.localPath)
         videos.push(video)
         face = new THREE.VideoTexture(video)
@@ -98,12 +108,11 @@ export function WorkShelf({
       } else {
         face = loadTexture(piece.face.localPath)
       }
-      const ratio = piece.w / piece.h
       const height = ratio > 1.1 ? 1.99 : 2.65
       const width = height * ratio
       const depth =
         piece.kind === 'book'
-          ? (width * (piece.spineWide ?? 1)) / piece.w
+          ? width * Math.max(shelf ? 0 : 0.09, (piece.spineWide ?? 1) / piece.w)
           : 0.045
       const spine = piece.spine ? loadTexture(piece.spine) : null
       const edge = new THREE.MeshBasicMaterial({ color: 0x181817 })
@@ -118,9 +127,14 @@ export function WorkShelf({
         binding,
         page,
         page,
-        cover,
+        framed ? edge : cover,
         edge,
       ])
+      if (framed) {
+        const aperture = new THREE.Mesh(new THREE.PlaneGeometry(width - 0.055 * ratio, height - 0.055), cover)
+        aperture.position.z = depth / 2 + 0.001
+        mesh.add(aperture)
+      }
       mesh.userData.index = i
       scene.add(mesh)
       return mesh
@@ -145,11 +159,11 @@ export function WorkShelf({
           mesh.rotation.y = -0.25 - Math.max(-1, Math.min(1, offset)) * 0.35
         } else {
           mesh.position.set(
-            Math.sin(angle) * (narrow ? 2.8 : 3.05),
+            Math.sin(angle) * (narrow ? 2.8 : 3.05) + Math.cos(angle) * 0.12,
             (Math.cos(angle) - 1) * 0.32,
             Math.cos(angle) * 2.6,
           )
-          mesh.rotation.y = 0.29 + Math.sin(angle) * -1.02
+          mesh.rotation.y = 0.29 * Math.cos(angle) + Math.sin(angle) * 0.62
         }
       })
       renderer.render(scene, camera)
@@ -209,7 +223,7 @@ export function WorkShelf({
           ),
           camera,
         )
-        const hit = ray.intersectObjects(meshes)[0]
+        const hit = ray.intersectObjects(meshes, false)[0]
         if (hit) open.current(hit.object.userData.index)
       }
       go(Math.round(target.current))
@@ -234,6 +248,12 @@ export function WorkShelf({
       })
       textures.forEach((t) => t.dispose())
       meshes.forEach((m) => {
+        for (const child of m.children) {
+          if (child instanceof THREE.Mesh) {
+            child.geometry.dispose()
+            child.material.dispose()
+          }
+        }
         m.geometry.dispose()
         new Set(m.material).forEach((mat) => mat.dispose())
       })
@@ -283,14 +303,14 @@ export function WorkShelf({
                 ? 1 - Math.min(2, Math.abs(offset)) * 0.4
                 : Math.cos(angle)
               const x = shelf ? offset * 30 : Math.sin(angle) * 27
-              const rotation = shelf ? -18 : 16 - Math.sin(angle) * 54
+              const rotation = shelf ? -18 : 16 * Math.cos(angle) + Math.sin(angle) * 36
               return (
                 <button
                   key={work.title}
                   className="work-fallback-piece"
                   aria-label={work.title}
                   style={{
-                    aspectRatio: work.piece.w / work.piece.h,
+                    aspectRatio: !shelf && work.piece.kind === 'screen' ? 4 / 3 : work.piece.w / work.piece.h,
                     zIndex: Math.round(depth * 10 + 12),
                     transform: `translate(-50%,-50%) translateX(${x}vw) translateY(${(1 - depth) * 3}vh) scale(${0.74 + depth * 0.26}) rotateY(${rotation}deg)`,
                   }}

@@ -27,6 +27,28 @@ export default function Newsletter() {
     return () => window.clearTimeout(timer)
   }, [status, excluded])
 
+  const [obscured, setObscured] = useState(true)
+  useEffect(() => {
+    if (excluded || status === 'waiting' || status === 'closed') return
+    function check() {
+      const targets = document.querySelectorAll('.info-film, .site-footer')
+      setObscured(Array.from(targets).some((target) => {
+        const rect = target.getBoundingClientRect()
+        return rect.top < innerHeight + 16 && rect.bottom > 0
+      }))
+    }
+    check()
+    const resize = new ResizeObserver(check)
+    resize.observe(document.body)
+    window.addEventListener('scroll', check, { passive: true })
+    window.addEventListener('resize', check)
+    return () => {
+      resize.disconnect()
+      window.removeEventListener('scroll', check)
+      window.removeEventListener('resize', check)
+    }
+  }, [excluded, pathname, status])
+
   function finish(next: 'posted' | 'closed') {
     try {
       localStorage.setItem(
@@ -41,7 +63,7 @@ export default function Newsletter() {
 
   if (excluded || status === 'waiting' || status === 'closed') return null
   return (
-    <aside className={'postcard ' + status} aria-label="Newsletter">
+    <aside className={'postcard ' + status} aria-label="Newsletter" inert={obscured} data-obscured={obscured}>
       <div className="postcard-leaf postcard-heading">
         <small className="meta">Newsletter</small>
         <button

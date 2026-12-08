@@ -285,3 +285,23 @@
     margin-bottom: 32px;
   }
 }
+
+@media (min-width: 721px) {
+  .selected-works {
+    scroll-margin-top: var(--bar-h);
+    padding: 4px 0 24px;
+  }
+  .selected-works > h2 {
+    scroll-margin-top: calc(var(--bar-h) + 4px);
+  }
+  .selected-works .work-stage {
+    height: min(68svh, calc(100svh - var(--bar-h) - max(2.6rem, 116.44 * var(--u)) - 150px));
+  }
+  .selected-works .work-controls {
+    margin: 8px auto 12px;
+  }
+}
+.selected-works .work-fallback-piece video {
+  object-fit: cover;
+  border: 3px solid #181817;
+}
