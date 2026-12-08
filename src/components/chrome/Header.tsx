@@ -9,6 +9,7 @@ import {
   UserRound,
 } from 'lucide-react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
+import { resolveAssetUrl } from '../../lib/assets'
 import { useStore } from '../../state/store'
 import { navigation } from './navigation'
 import CurrencyMenu from './CurrencyMenu'
@@ -19,15 +20,15 @@ import BagDrawer from './BagDrawer'
 
 export default function Header({ dark }: { dark: boolean }) {
   const { overlay, setOverlay, count, wishlist, user, setTheme } = useStore()
-  const { key } = useLocation()
+  const { key, hash } = useLocation()
   const previous = useRef(key)
   useEffect(() => {
     if (previous.current !== key) {
       setOverlay(null)
       previous.current = key
-      window.scrollTo(0, 0)
+      if (!hash) window.scrollTo(0, 0)
     }
-  }, [key, setOverlay])
+  }, [key, hash, setOverlay])
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
@@ -98,7 +99,7 @@ export default function Header({ dark }: { dark: boolean }) {
           <Link to="/" aria-label="Shutabug — home">
             <img
               className="logo"
-              src="/assets/brand/shutabug-logo.svg"
+              src={resolveAssetUrl('brand/shutabug-logo.svg')}
               alt=""
             />
           </Link>

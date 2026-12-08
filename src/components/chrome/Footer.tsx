@@ -1,35 +1,24 @@
 import { Link } from 'react-router-dom'
-import { policyLinks } from './navigation'
+import { resolveAssetUrl } from '../../lib/assets'
+
 export default function Footer() {
   return (
     <footer className="site-footer">
-      <div className="footer-brand">
-        <Link to="/" aria-label="Gallery">
-          <img className="logo" src="/assets/brand/shutabug-logo.svg" alt="" />
-        </Link>
-        <span>© Shutabug, 2026</span>
-      </div>
+      <span>© Shutabug, 2026</span>
       <div className="socials">
-        {[
-          ['x', 'X'],
-          ['instagram', 'Instagram'],
-          ['tiktok', 'TikTok'],
-        ].map(([icon, label]) => (
+        {['X', 'Instagram', 'TikTok'].map((label) => (
           <img
-            key={icon}
-            src={'/assets/brand/icon-social-' + icon + '.svg'}
+            key={label}
+            src={resolveAssetUrl(
+              'brand/icon-social-' + label.toLowerCase() + '.svg',
+            )}
             alt={label}
           />
         ))}
       </div>
-      <nav aria-label="Footer">
-        <Link to="/">Index</Link>
-        <Link to="/shop/all">All wares</Link>
-        {policyLinks.map((title) => (
-          <Link to={'/' + title.toLowerCase()} key={title}>
-            {title}
-          </Link>
-        ))}
+      <nav aria-label="Policies">
+        Policies: <Link to="/privacy">Privacy</Link>,{' '}
+        <Link to="/terms">Terms</Link> and <Link to="/shipping">Shipping</Link>
       </nav>
     </footer>
   )

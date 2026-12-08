@@ -104,7 +104,7 @@ export default function BagDrawer() {
               {bag.map((item) => (
                 <article className="bag-item" key={item.id}>
                   <Link to={item.href} onClick={() => setOverlay(null)}>
-                    <img src={resolveAssetUrl(item.image)} alt={item.title} />
+                    <img src={resolveAssetUrl(item.image, item.href)} alt={item.title} />
                   </Link>
                   <div>
                     <Link to={item.href} onClick={() => setOverlay(null)}>

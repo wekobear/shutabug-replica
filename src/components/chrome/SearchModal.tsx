@@ -158,8 +158,11 @@ export default function SearchModal() {
                         to={localRoute(entry.href)}
                         onClick={() => setOverlay(null)}
                       >
-                        {entry.thumb && (
-                          <img src={resolveAssetUrl(entry.thumb)} alt="" />
+                        {(entry.thumb || entry.group === 'shop') && (
+                          <img
+                            src={resolveAssetUrl(entry.thumb, entry.href)}
+                            alt=""
+                          />
                         )}
                         <span className="search-copy">
                           <span>

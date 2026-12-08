@@ -31,7 +31,7 @@ function PuzzleCatalogue() {
       <div className="puzzle-catalogue">
         {puzzles.map((entry) => (
           <Link to={entry.href} key={entry.id}>
-            <img loading="lazy" src={resolveAssetUrl(entry.thumb)} alt="" />
+            <img loading="lazy" src={resolveAssetUrl(entry.thumb, entry.href)} alt="" />
             <h2>{entry.title}</h2>
             <small>{formatPrice(entry.price ?? 7900, currency)}</small>
           </Link>
@@ -86,14 +86,14 @@ function PrintCatalogue() {
     ? runs[current.slug].map((item) => ({
         title: item.title,
         href: item.href,
-        image: resolveAssetUrl(item.image.src),
+        image: resolveAssetUrl(item.image.src, item.href),
         ratio: item.image.ratio,
         price: formatPrice(item.price, currency),
       }))
     : catalog.runs.covers.map((item) => ({
         title: item.title,
         href: item.href,
-        image: resolveAssetUrl(item.image.src),
+        image: resolveAssetUrl(item.image.src, item.href),
         ratio: item.image.ratio,
         caption: item.caption,
       }))

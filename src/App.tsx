@@ -12,16 +12,14 @@ import Newsletter from './components/chrome/Newsletter'
 import Footer from './components/chrome/Footer'
 import Gallery from './pages/Gallery'
 import Catalog from './pages/Catalog'
-import {
-  Info,
-  Portfolio,
-  Auctions,
-  Wishlist,
-  SignIn,
-  Policy,
-  Missing,
-} from './pages/Studio'
+import { Auctions, Wishlist, SignIn, Policy, Missing } from './pages/Studio'
 
+const Info = lazy(() =>
+  import('./pages/Info').then((m) => ({ default: m.InfoPage })),
+)
+const Portfolio = lazy(() =>
+  import('./pages/Portfolio').then((m) => ({ default: m.PortfolioPage })),
+)
 const Product = lazy(() => import('./pages/Product'))
 
 function Shell() {
@@ -69,7 +67,7 @@ function Shell() {
             <Route path="/info" element={<Info />} />
             <Route path="/auctions" element={<Auctions />} />
             <Route path="/portfolio" element={<Portfolio />} />
-            <Route path="/portfolio/:slug" element={<Portfolio />} />
+            <Route path="/portfolio/:category" element={<Portfolio />} />
             <Route path="/portfolio/:category/:slug" element={<Portfolio />} />
             <Route path="/wishlist" element={<Wishlist />} />
             <Route path="/sign-in" element={<SignIn />} />

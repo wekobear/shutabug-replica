@@ -1,3 +1,4 @@
+import { resolveAssetUrl } from '../../lib/assets'
 import { Bookmark, X } from 'lucide-react'
 import { Link } from 'react-router-dom'
 import { useStore } from '../../state/store'
@@ -16,7 +17,7 @@ export default function MobileMenu() {
         <Link to="/" aria-label="Gallery" onClick={() => setOverlay(null)}>
           <img
             className="logo"
-            src="/assets/brand/shutabug-logo.svg"
+            src={resolveAssetUrl('brand/shutabug-logo.svg')}
             alt="Shutabug home"
           />
         </Link>

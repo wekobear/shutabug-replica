@@ -1,6 +1,7 @@
 import { createElement, Fragment, lazy, useState, type ReactNode } from 'react'
 import { Bookmark, Box, Puzzle, Star } from 'lucide-react'
 import { Link, useLocation, useParams } from 'react-router-dom'
+import { Missing } from './Studio'
 import { resolveAssetUrl } from '../lib/assets'
 import { useData } from '../lib/data'
 import { formatPrice } from '../lib/currency'
@@ -64,16 +65,10 @@ export default function Product() {
     runs.find(([, rows]) => rows.some((row) => row.href === printHref))
   const products = group?.[1] ?? []
   const item = products.find((row) => row.href === printHref)
-  if (!item && !entry)
-    return (
-      <main className="page">
-        <h1>Work not found</h1>
-        <Link to="/shop">Browse the shop →</Link>
-      </main>
-    )
+  if (!item && !entry) return <Missing />
   // Retain the legacy direct links for the two unopened merchandise categories.
   if (!puzzle && category !== 'prints' && entry) {
-    const image = resolveAssetUrl(entry.thumb)
+    const image = resolveAssetUrl(entry.thumb, entry.href)
     const saved = wishlist.some((row) => row.href === href)
     return (
       <main className="page product">
@@ -122,6 +117,7 @@ export default function Product() {
     printHref === model.href
       ? model.localArtPath
       : (item?.image.src ?? entry?.thumb),
+    href,
   )
   const details = Object.fromEntries(
     model.variantTypes.map((g) => [g.name, optionFor(g, variant)]),
@@ -337,7 +333,7 @@ export default function Product() {
             {related.map((row) => (
               <Link key={row.key} to={row.href}>
                 <img
-                  src={resolveAssetUrl(row.image.src)}
+                  src={resolveAssetUrl(row.image.src, row.href)}
                   alt=""
                   loading="lazy"
                 />

@@ -1,0 +1,287 @@
+.selected-works {
+  position: relative;
+  background: var(--bg);
+  text-align: center;
+  padding: 22px 0 clamp(54px, 8vh, 100px);
+}
+.selected-works > h2,
+.portfolio-shelf > h1 {
+  font: 400 max(2.6rem, calc(116.44 * var(--u)))/1 var(--display);
+  text-transform: uppercase;
+}
+.work-stage {
+  position: relative;
+  width: 100%;
+  height: min(70svh, 670px);
+  min-height: 300px;
+  margin: 0 auto;
+}
+.work-stage canvas {
+  width: 100%;
+  height: 100%;
+  display: block;
+  touch-action: pan-y;
+  cursor: grab;
+}
+.work-stage canvas[hidden] {
+  display: none;
+}
+.work-stage canvas:active {
+  cursor: grabbing;
+}
+.work-keyboard {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  opacity: 0;
+  pointer-events: none;
+}
+.work-keyboard:focus-visible {
+  background: var(--paper);
+  padding: 12px;
+  opacity: 1;
+  pointer-events: auto;
+}
+.work-fallback {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  touch-action: pan-y;
+  user-select: none;
+  perspective: 1000px;
+}
+.work-fallback-piece {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  height: 72%;
+  max-width: 83vw;
+  transform-style: preserve-3d;
+  cursor: grab;
+  outline-offset: 3px;
+}
+.work-fallback-piece:active {
+  cursor: grabbing;
+}
+.work-fallback-piece :is(img, video) {
+  height: 100%;
+  width: 100%;
+  object-fit: fill;
+  pointer-events: none;
+}
+.work-fallback-piece .work-fallback-spine {
+  position: absolute;
+  right: 100%;
+  top: 0;
+  width: 6%;
+  transform: rotateY(-90deg);
+  transform-origin: right center;
+}
+.work-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  margin: 14px auto 22px;
+}
+.work-controls .round {
+  background: transparent;
+}
+.work-controls .round:hover {
+  color: var(--paper);
+  background: var(--ink);
+}
+.case-dialog {
+  inset: 0;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  padding: clamp(68px, 8.2vh, 80px) clamp(18px, 5.55vw, 84px)
+    clamp(18px, 3.55vh, 40px);
+  background: transparent;
+  color: var(--ink);
+  overflow: hidden;
+  text-align: left;
+}
+.case-dialog::backdrop {
+  background: color-mix(in srgb, var(--bg) 80%, transparent);
+  backdrop-filter: blur(14px);
+}
+.case-close {
+  position: absolute;
+  right: 20px;
+  top: 20px;
+  padding: 7px 16px;
+  border: 1px solid var(--line-field);
+  border-radius: 24px;
+  background: var(--bg);
+  font: 16px/1.4 var(--serif);
+}
+.case-sheet {
+  height: 100%;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  overflow-y: scroll;
+  overscroll-behavior: contain;
+  padding: clamp(32px, 5.2vw, 80px) clamp(20px, 6.1vw, 94px);
+  animation: case-rise 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+@keyframes case-rise {
+  from {
+    transform: translateY(8vh);
+    opacity: 0;
+  }
+}
+.case-sheet h2 {
+  font-size: clamp(48px, 7.55vw, 108px);
+  margin: 0 0 0.35em;
+}
+.case-gallery {
+  display: grid;
+  gap: clamp(24px, 3.35vw, 52px);
+}
+.case-row {
+  display: flex;
+  align-items: center;
+  gap: clamp(24px, 3.35vw, 52px);
+}
+.case-row > * {
+  flex: 1 1 0;
+  min-width: 0;
+  width: 0;
+}
+.case-row :is(img, video),
+.case-prints img {
+  display: block;
+  height: auto;
+}
+.case-row .case-copy {
+  font: clamp(18px, 1.6vw, 24px)/1.35 var(--serif);
+  text-align: left;
+}
+.case-copy p + p {
+  margin-top: 1em;
+}
+.case-prints {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  align-items: start;
+  gap: 24px;
+}
+.case-gallery > a {
+  justify-self: start;
+}
+.portfolio-shelf {
+  padding-top: 42px;
+}
+.portfolio-shelf .work-stage {
+  height: 58svh;
+}
+.work-shelf-label {
+  display: grid;
+  gap: 6px;
+  margin: 0 auto;
+}
+.work-shelf-label strong {
+  font: 400 34px/1 var(--display);
+  text-transform: uppercase;
+}
+.portfolio-pages {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 35px 24px 72px;
+}
+.portfolio-pages > header {
+  text-align: center;
+  margin: 0 auto 58px;
+}
+.portfolio-pages header h1 {
+  font: 400 44px/1.1 var(--display);
+  margin: 14px auto 20px;
+}
+.portfolio-pages header p {
+  color: var(--muted);
+  font: 11px/1.7 var(--mono);
+  letter-spacing: 0.03em;
+  max-width: 564px;
+  margin: 0 auto;
+}
+.portfolio-detail > img,
+.portfolio-detail figure :is(img, video),
+.portfolio-category-face > :is(img, video) {
+  width: 100%;
+  height: auto;
+}
+.portfolio-detail figure {
+  margin: 0;
+}
+.portfolio-detail figcaption {
+  color: var(--muted);
+  font: 12px/1.5 var(--mono);
+  margin: 8px 0;
+}
+.portfolio-detail > a {
+  display: block;
+  margin-top: 40px;
+  text-align: right;
+}
+.portfolio-category-face {
+  max-width: 840px;
+  margin: auto;
+}
+.portfolio-category-face > :is(img, video) {
+  max-height: 65vh;
+  object-fit: contain;
+}
+.portfolio-index {
+  margin-top: 48px;
+  border-top: var(--hair);
+}
+.portfolio-index a {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 24px 0;
+  min-height: 90px;
+  border-bottom: var(--hair);
+}
+.portfolio-index h2 {
+  flex: 1;
+  font-size: clamp(25px, 3vw, 44px);
+}
+.portfolio-index img {
+  width: clamp(72px, 13vw, 180px);
+  height: 82px;
+  object-fit: cover;
+}
+@media (max-width: 720px) {
+  .work-stage {
+    height: min(65svh, 460px);
+  }
+  .work-controls {
+    margin-top: 6px;
+  }
+  .case-dialog {
+    padding-inline: 10px;
+  }
+  .case-row {
+    flex-direction: column;
+  }
+  .case-row > * {
+    width: 100%;
+    flex: none;
+  }
+  .case-sheet {
+    padding: 28px 18px;
+  }
+  .portfolio-pages {
+    padding: 26px 16px 54px;
+  }
+  .portfolio-pages > header {
+    margin-bottom: 32px;
+  }
+}
